@@ -12,32 +12,39 @@
      <!-- css link  -->
       <link rel="stylesheet" href="index.css">
 </head>
-<body class="bg-[#f4f5f7] h-[100vh] flex justify-center items-center ">
+<body class="bg-[#f4f5f7] h-[100vh] flex flex-col justify-center items-center ">
+
+    <div class="h-[130px] w-[300px]  bg-[url(/assets/bg.png)] bg-cover flex justify-center items-center">
+        <img src="/assets/Group.png" alt="">
+    </div>
 
     <form class=" bg-white rounded-2xl p-8 w-[350px]" >
         <div>
-            <label class="font-semibold" for="">Mobile Number</label>
+            <label class="font-semibold"  for="">Mobile Number</label>
 
             <br>
             
-            <input type="text" placeholder="Inter Your Number" class="input bg-[#f4f5f7] mt-2 rounded-2xl " />
+            <input type="text" placeholder="Inter Your Number" class="input bg-[#f4f5f7] mt-2 rounded-2xl " id="mobileNumber" />
             <br>
 
             <div class="mt-5">
 
-                <label class="font-semibold" for="">4 Digit Pin</label>
+                <label class="font-semibold"  for="">4 Digit Pin</label>
 
             <br>
             
-            <input type="text" placeholder="Inter 4 Digit Pin" class="input bg-[#f4f5f7] mt-2 rounded-2xl" />
+            <input type="text" placeholder="Inter 4 Digit Pin" class="input bg-[#f4f5f7] mt-2 rounded-2xl" id="pinNumber" />
             </div>
 
 
         </div>
 
-        <button class="btn btn-primary mt-5 w-full rounded-2xl bg-[#0874f2]  border-none">Login</button>
+        <button class="btn btn-primary mt-5 w-full rounded-2xl bg-[#0874f2]  border-none " id="loginBtn">Login</button>
 
     </form>
     
+
+    <!-- js script  -->
+    <script src="script.js"></script>
 </body>
 </html>
