@@ -9,8 +9,35 @@
 
     <!-- tailwind cdn  -->
      <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+     <!-- css link  -->
+      <link rel="stylesheet" href="index.css">
 </head>
-<body>
+<body class="bg-[#f4f5f7] h-[100vh] flex justify-center items-center ">
+
+    <form class=" bg-white rounded-2xl p-8 w-[350px]" >
+        <div>
+            <label class="font-semibold" for="">Mobile Number</label>
+
+            <br>
+            
+            <input type="text" placeholder="Inter Your Number" class="input bg-[#f4f5f7] mt-2 rounded-2xl " />
+            <br>
+
+            <div class="mt-5">
+
+                <label class="font-semibold" for="">4 Digit Pin</label>
+
+            <br>
+            
+            <input type="text" placeholder="Inter 4 Digit Pin" class="input bg-[#f4f5f7] mt-2 rounded-2xl" />
+            </div>
+
+
+        </div>
+
+        <button class="btn btn-primary mt-5 w-full rounded-2xl bg-[#0874f2]  border-none">Login</button>
+
+    </form>
     
 </body>
 </html>
